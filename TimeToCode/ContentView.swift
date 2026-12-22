@@ -1,10 +1,3 @@
-//
-//  ContentView.swift
-//  TimeToCode
-//
-//  Created by Toy085 on 10/12/2026.
-//
-
 import SwiftUI
 import SwiftData
 
