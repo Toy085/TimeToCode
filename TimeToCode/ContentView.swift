@@ -10,14 +10,9 @@ import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Text("Hello world")
-        }
-        NavigationStack {
-            HStack {
-                Button("Home") {}
-                Button("Settings") {}
-            }
+        TabView(selection: /*@START_MENU_TOKEN@*//*@PLACEHOLDER=Selection@*/.constant(1)/*@END_MENU_TOKEN@*/) {
+            Text("Hello,").tabItem { Text("Home") }.tag(1)
+            Text("World!").tabItem { Text("Settings") }.tag(2)
         }
     }
 }
