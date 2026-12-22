@@ -13,6 +13,12 @@ struct ContentView: View {
         VStack {
             Text("Hello world")
         }
+        NavigationStack {
+            HStack {
+                Button("Home") {}
+                Button("Settings") {}
+            }
+        }
     }
 }
 
