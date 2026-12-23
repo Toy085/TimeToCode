@@ -12,6 +12,7 @@ struct ContentView: View {
                 Image(systemName: "gear")
             }
             .tag(2)
+            //.badge("!")
         }
     }
 }
